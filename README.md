@@ -16,9 +16,9 @@ https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset
 
 ## Roadmap
 - [x] Custom CNN (current accuracy: 72.66%)
-- [ ] Pretrained ResNet50
+- [x] Pretrained ResNet50
 - [ ] Dual-branch fusion model
-- [ ] Semi-supervised pseudo-labeling
+- [x] Semi-supervised pseudo-labeling
 - [ ] Final comparison with the paper
 
 ## Differences from the paper
